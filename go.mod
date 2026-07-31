@@ -13,7 +13,7 @@ require (
 	github.com/Azure/mcp-kubernetes v0.0.13
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
-	github.com/gopacket/gopacket v1.5.0
+	github.com/gopacket/gopacket v1.6.1
 	github.com/inspektor-gadget/inspektor-gadget v0.50.1
 	github.com/mark3labs/mcp-go v0.46.0
 	github.com/microsoft/ApplicationInsights-Go v0.4.4
